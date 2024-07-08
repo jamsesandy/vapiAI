@@ -42,7 +42,7 @@ const Orb: React.FC = () => {
     const scene = new THREE.Scene();
     const group = new THREE.Group();
     const camera = new THREE.PerspectiveCamera(
-      45,
+      20,
       window.innerWidth / window.innerHeight,
       0.5,
       100,
@@ -56,7 +56,7 @@ const Orb: React.FC = () => {
     cameraRef.current = camera;
 
     const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
-    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setSize(window.innerWidth / 3, window.innerHeight / 3);
     rendererRef.current = renderer;
 
     const icosahedronGeometry = new THREE.IcosahedronGeometry(10, 8);
